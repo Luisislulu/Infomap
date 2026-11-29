@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T04:48:15.858Z",
-  "issueDate": "2026-11-28",
-  "issueNumber": "2026.11.28",
+  "generatedAt": "2026-11-29T03:51:12.009Z",
+  "issueDate": "2026-11-29",
+  "issueNumber": "2026.11.29",
   "sources": [
     {
       "key": "github",
@@ -182,19 +182,6 @@
   ],
   "items": [
     {
-      "id": "alpha-xiv-e49161bb0e54",
-      "title": "An algebraic quantization of gravity from the null cone",
-      "url": "https://www.alphaxiv.org/abs/2611.34924",
-      "source": "alphaXiv",
-      "sourceKey": "alpha-xiv",
-      "category": "Research discovery",
-      "publishedAt": "2026-11-25T18:58:55.000Z",
-      "rank": 1,
-      "score": 93.6,
-      "metric": "78 votes · 5811 views",
-      "summary": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at "
-    },
-    {
       "id": "alpha-xiv-4ba8a3f5751f",
       "title": "Mixture-of-Loops Transformer",
       "url": "https://www.alphaxiv.org/abs/2611.34923",
@@ -202,23 +189,23 @@
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
       "publishedAt": "2026-11-25T18:58:53.000Z",
-      "rank": 2,
-      "score": 91.4,
-      "metric": "96 votes · 1047 views",
+      "rank": 1,
+      "score": 93.6,
+      "metric": "190 votes · 2658 views",
       "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce"
     },
     {
-      "id": "alpha-xiv-32f7e6221607",
-      "title": "Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems",
-      "url": "https://www.alphaxiv.org/abs/2611.32606",
+      "id": "alpha-xiv-e49161bb0e54",
+      "title": "An algebraic quantization of gravity from the null cone",
+      "url": "https://www.alphaxiv.org/abs/2611.34924",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2026-11-24T13:37:54.000Z",
-      "rank": 3,
-      "score": 89.2,
-      "metric": "160 votes · 1937 views",
-      "summary": "Large language models increasingly work as teams of agents, and a team is expected to solve problems beyond the reach of any single member. Most evaluations credit a team for outperforming a single agent, without accounting for the additional computation: a team may consume many "
+      "publishedAt": "2026-11-25T18:58:55.000Z",
+      "rank": 2,
+      "score": 91.4,
+      "metric": "111 votes · 6933 views",
+      "summary": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at "
     },
     {
       "id": "alpha-xiv-0b774d54d1fd",
@@ -228,23 +215,36 @@
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
       "publishedAt": "2026-11-25T18:54:03.000Z",
-      "rank": 4,
-      "score": 87,
-      "metric": "22 votes · 340 views",
+      "rank": 3,
+      "score": 89.2,
+      "metric": "35 votes · 479 views",
       "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the w"
     },
     {
-      "id": "alpha-xiv-389d7770dda4",
-      "title": "Latent Refinement Decoding: Enhancing Diffusion-Based Language Models by Refining Belief States",
-      "url": "https://www.alphaxiv.org/abs/2510.11052",
+      "id": "alpha-xiv-32f7e6221607",
+      "title": "Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems",
+      "url": "https://www.alphaxiv.org/abs/2611.32606",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2025-10-13T06:38:13.000Z",
+      "publishedAt": "2026-11-24T13:37:54.000Z",
+      "rank": 4,
+      "score": 87,
+      "metric": "187 votes · 2164 views",
+      "summary": "Large language models increasingly work as teams of agents, and a team is expected to solve problems beyond the reach of any single member. Most evaluations credit a team for outperforming a single agent, without accounting for the additional computation: a team may consume many "
+    },
+    {
+      "id": "alpha-xiv-77c9f6cd64e2",
+      "title": "Same Function, Different Mechanism: Implementation-Local Geometry Beyond Accuracy",
+      "url": "https://www.alphaxiv.org/abs/2611.01328",
+      "source": "alphaXiv",
+      "sourceKey": "alpha-xiv",
+      "category": "Research discovery",
+      "publishedAt": "2026-10-31T22:53:32.000Z",
       "rank": 5,
       "score": 84.8,
-      "metric": "28 votes · 539 views",
-      "summary": "Autoregressive (AR) models remain the dominant paradigm for natural language generation, but their strictly sequential decoding process leads to high inference latency. Recent diffusion-inspired language models, such as LLaDA and Dream, alleviate this issue through parallel gener"
+      "metric": "2 votes · 6 views",
+      "summary": "Two models can make exactly the same predictions yet respond differently when their implementations are perturbed. A lookup table can change one case independently; a shared rule couples changes across cases. We compare these mechanisms through an implementation chart: a specifie"
     },
     {
       "id": "alpha-xiv-f3d0611e5217",
@@ -256,21 +256,34 @@
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "rank": 6,
       "score": 82.6,
-      "metric": "24 votes · 384 views",
+      "metric": "36 votes · 616 views",
       "summary": "A family of benchmarks testing whether LLMs can read, fix and write neural network weights, with tools or from the weights alone. WSB-LM and WSB-Backdoor are the first two."
     },
     {
-      "id": "alpha-xiv-395ff6e3b954",
-      "title": "Reinforcement Learning Can Be Recovered From Its Own Rollouts",
-      "url": "https://www.alphaxiv.org/abs/2611.33102",
+      "id": "alpha-xiv-40c640d14f73",
+      "title": "Planning With Geometry: Designing Algorithms Through Probabilistic Inference",
+      "url": "https://www.alphaxiv.org/abs/2611.planning-geometry-probabilistic-inference",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2026-11-24T18:38:06.000Z",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
       "rank": 7,
-      "score": 80.4,
-      "metric": "73 votes · 1022 views",
-      "summary": "Broadly speaking, reinforcement learning (RL) post-training converts compute into model capabilities by training on model-generated data. Typically, the rollouts are discarded after each update, and the knowledge acquired during RL resides in the model weights. In this work, we i"
+      "score": 81.9,
+      "metric": "2 votes · 261 views",
+      "summary": "Many approaches to reinforcement learning formulate planning as probabilistic inference. This tutorial highlights a benefit of such formulations beyond uncertainty quantification: the freedom to choose an inference method is also the freedom to choose how a planner explores compe"
+    },
+    {
+      "id": "alpha-xiv-e17cedc7e9cb",
+      "title": "Can image generation help visual reasoning? An empirical study",
+      "url": "https://www.alphaxiv.org/abs/2611.34935",
+      "source": "alphaXiv",
+      "sourceKey": "alpha-xiv",
+      "category": "Research discovery",
+      "publishedAt": "2026-11-25T18:59:31.000Z",
+      "rank": 8,
+      "score": 78.2,
+      "metric": "11 votes · 154 views",
+      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-lan"
     },
     {
       "id": "alpha-xiv-924d1a2e8351",
@@ -280,9 +293,9 @@
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
       "publishedAt": "2026-11-25T09:30:49.000Z",
-      "rank": 8,
-      "score": 78.2,
-      "metric": "8 votes · 153 views",
+      "rank": 9,
+      "score": 76,
+      "metric": "16 votes · 245 views",
       "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retr"
     },
     {
@@ -293,23 +306,23 @@
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
       "publishedAt": "2026-11-25T17:39:10.000Z",
-      "rank": 9,
-      "score": 76,
-      "metric": "15 votes · 199 views",
+      "rank": 10,
+      "score": 73.8,
+      "metric": "18 votes · 303 views",
       "summary": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-acti"
     },
     {
-      "id": "alpha-xiv-e17cedc7e9cb",
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "url": "https://www.alphaxiv.org/abs/2611.34935",
-      "source": "alphaXiv",
-      "sourceKey": "alpha-xiv",
-      "category": "Research discovery",
-      "publishedAt": "2026-11-25T18:59:31.000Z",
-      "rank": 10,
-      "score": 73.8,
-      "metric": "3 votes · 83 views",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-lan"
+      "id": "apollo-daily-spark-0fc10be22c28",
+      "title": "US Energy Consumption per Capita Has Fallen Since the 1970s Peak",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/us-energy-consumption-per-capita-has-fallen-since-the-1970s-peak",
+      "source": "Apollo Daily Spark",
+      "sourceKey": "apollo-daily-spark",
+      "category": "Macro & markets",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "rank": 1,
+      "score": 93.3,
+      "metric": "Macroeconomic Indicators & Trends",
+      "summary": "Americans use roughly 20% less energy per person today than in the 1970s, even as the economy has grown many times larger, with efficiency gains cutting across every sector, see chart below."
     },
     {
       "id": "apollo-daily-spark-e313bb12882f",
@@ -319,8 +332,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "rank": 1,
-      "score": 93.1,
+      "rank": 2,
+      "score": 89.6,
       "metric": "Financial Markets & Risk Dynamics",
       "summary": "The amount of stablecoins outstanding has started to decline, see chart below."
     },
@@ -332,8 +345,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "rank": 2,
-      "score": 89.6,
+      "rank": 3,
+      "score": 87.4,
       "metric": "Macroeconomic Indicators & Trends",
       "summary": "Fewer than one in five workers aged 55 to 64 max out their 401(k) contributions, and the share is just 2% for workers under 25, see chart below."
     },
@@ -345,8 +358,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "rank": 3,
-      "score": 87.4,
+      "rank": 4,
+      "score": 85.2,
       "metric": "Global & Geopolitical Developments",
       "summary": "China added roughly 550 GW of power capacity in 2025, nearly triple its 2020 pace and close to 10 times what the US added."
     },
@@ -358,8 +371,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "rank": 4,
-      "score": 85.2,
+      "rank": 5,
+      "score": 83,
       "metric": "Financial Markets & Risk Dynamics",
       "summary": "Software is being hit by a double whammy of AI disruption and rates staying higher for longer."
     },
@@ -371,8 +384,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-23T00:00:00.000Z",
-      "rank": 5,
-      "score": 83,
+      "rank": 6,
+      "score": 80.8,
       "metric": "Financial Markets & Risk Dynamics",
       "summary": "The US now makes up roughly 75% of developed-market equity value, up from about 50% in 2008, while Europe’s share has roughly halved from over 30% to about 15%."
     },
@@ -384,8 +397,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-22T00:00:00.000Z",
-      "rank": 6,
-      "score": 80.8,
+      "rank": 7,
+      "score": 78.6,
       "metric": "Financial Markets & Risk Dynamics",
       "summary": "Private equity deals in global sports have roughly doubled from about 100 a year in 2021-2023 to almost 200 in both 2024 and 2025, a sign that investors increasingly see sports as an institutional-grade asset class, see chart below."
     },
@@ -397,8 +410,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-21T00:00:00.000Z",
-      "rank": 7,
-      "score": 78.6,
+      "rank": 8,
+      "score": 76.4,
       "metric": "Macroeconomic Indicators & Trends",
       "summary": "Statue of Liberty visits are running a touch below recent years, pointing to a mild cooling in discretionary spending."
     },
@@ -410,8 +423,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-20T00:00:00.000Z",
-      "rank": 8,
-      "score": 76.4,
+      "rank": 9,
+      "score": 74.2,
       "metric": "Financial Markets & Risk Dynamics",
       "summary": "The convergence in yields across asset classes is remarkable, see chart below."
     },
@@ -423,23 +436,10 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-11-19T00:00:00.000Z",
-      "rank": 9,
-      "score": 74.2,
-      "metric": "Macroeconomic Indicators & Trends",
-      "summary": "AI investment added roughly 1.3 percentage points to real GDP growth over the last three quarters, or about 65% of the roughly 2% cumulative growth, led by software and computers, see chart below."
-    },
-    {
-      "id": "apollo-daily-spark-235a7bc21171",
-      "title": "Half of Southern Europe’s Young Adults Still Live With Their Parents",
-      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/half-of-southern-europes-young-adults-still-live-with-their-parents",
-      "source": "Apollo Daily Spark",
-      "sourceKey": "apollo-daily-spark",
-      "category": "Macro & markets",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
       "rank": 10,
       "score": 72,
       "metric": "Macroeconomic Indicators & Trends",
-      "summary": "In Italy and Spain, half of 25-34-year-olds live with their parents."
+      "summary": "AI investment added roughly 1.3 percentage points to real GDP growth over the last three quarters, or about 65% of the roughly 2% cumulative growth, led by software and computers, see chart below."
     },
     {
       "id": "blackrock-bii-8c3c11745577",
@@ -553,10 +553,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 1,
       "score": 116,
-      "metric": "Python · 1,608 stars today",
+      "metric": "Python · 1,367 stars today",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "titleZh": "elementalsouls / Claude-BugHunter"
     },
@@ -567,10 +567,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 2,
       "score": 113.8,
-      "metric": "Shell · 922 stars today",
+      "metric": "Shell · 819 stars today",
       "summary": "An agentic skills framework & software development methodology that works.",
       "titleZh": "obra / superpowers"
     },
@@ -581,10 +581,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 3,
       "score": 111.6,
-      "metric": "Python · 666 stars today",
+      "metric": "Python · 561 stars today",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "titleZh": "HKUDS / CLI-Anything"
     },
@@ -595,10 +595,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 4,
       "score": 109.4,
-      "metric": "Python · 660 stars today",
+      "metric": "Python · 395 stars today",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "titleZh": "jingyaogong / minimind"
     },
@@ -609,10 +609,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 5,
       "score": 107.2,
-      "metric": "TypeScript · 243 stars today",
+      "metric": "TypeScript · 215 stars today",
       "summary": "Cursor plugin specification and official plugins",
       "titleZh": "cursor / plugins"
     },
@@ -623,10 +623,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 6,
       "score": 105,
-      "metric": "TypeScript · 822 stars today",
+      "metric": "TypeScript · 717 stars today",
       "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "titleZh": "firecrawl / firecrawl"
     },
@@ -637,10 +637,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 7,
       "score": 102.8,
-      "metric": "C · 146 stars today",
+      "metric": "C · 135 stars today",
       "summary": "The official NGINX Open Source repository.",
       "titleZh": "nginx / nginx"
     },
@@ -651,10 +651,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 8,
       "score": 100.6,
-      "metric": "C++ · 151 stars today",
+      "metric": "C++ · 113 stars today",
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "titleZh": "openvinotoolkit / openvino"
     },
@@ -665,10 +665,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 9,
       "score": 98.4,
-      "metric": "HTML · 725 stars today",
+      "metric": "HTML · 495 stars today",
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "titleZh": "cathrynlavery / diagram-design"
     },
@@ -679,10 +679,10 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-11-28T04:48:15.858Z",
+      "publishedAt": "2026-11-29T03:51:12.009Z",
       "rank": 10,
       "score": 96.2,
-      "metric": "Python · 675 stars today",
+      "metric": "Python · 513 stars today",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "titleZh": "mvanhorn / last30days-skill"
     },
@@ -820,124 +820,124 @@
       "summaryZh": "根据高盛研究，提高社会流动性不仅是重要目标，也可能带来经济效益。"
     },
     {
-      "id": "hacker-news-77ab3d65a278",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections",
+      "id": "hacker-news-7e44fa4e8d4d",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-27T23:06:29.000Z",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
       "rank": 1,
       "score": 104.5,
-      "metric": "222 pts · 75 comments"
+      "metric": "232 pts · 96 comments"
     },
     {
-      "id": "hacker-news-db761872b666",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
+      "id": "hacker-news-6e1690b6807c",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-28T03:19:20.000Z",
+      "publishedAt": "2026-11-28T11:51:27.000Z",
       "rank": 2,
-      "score": 107.1,
-      "metric": "40 pts · 4 comments"
+      "score": 97.7,
+      "metric": "1193 pts · 456 comments"
     },
     {
-      "id": "hacker-news-f0dba848e4b2",
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+      "id": "hacker-news-29eecc57a238",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-26T17:20:27.000Z",
+      "publishedAt": "2026-11-28T21:41:36.000Z",
       "rank": 3,
-      "score": 91.8,
-      "metric": "171 pts · 39 comments"
+      "score": 99.7,
+      "metric": "180 pts · 96 comments"
     },
     {
-      "id": "hacker-news-01cdd83d3c55",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "id": "hacker-news-20aa1df59eca",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-25T15:16:53.000Z",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
       "rank": 4,
-      "score": 89.2,
-      "metric": "375 pts · 236 comments"
+      "score": 96.7,
+      "metric": "343 pts · 112 comments"
     },
     {
-      "id": "hacker-news-9b67ad13d338",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "id": "hacker-news-f6fa9fe3825f",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-27T15:40:31.000Z",
+      "publishedAt": "2026-11-29T02:24:23.000Z",
       "rank": 5,
-      "score": 92,
-      "metric": "469 pts · 241 comments"
+      "score": 100.6,
+      "metric": "21 pts · 6 comments"
     },
     {
-      "id": "hacker-news-b86131d83684",
-      "title": "Cyberpunk Television Shows",
-      "url": "https://shellzine.net/cyberpunk-television",
+      "id": "hacker-news-045130688435",
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-25T16:32:28.000Z",
+      "publishedAt": "2026-11-25T13:23:58.000Z",
       "rank": 6,
       "score": 84.8,
-      "metric": "63 pts · 53 comments"
+      "metric": "16 pts · 0 comments"
     },
     {
-      "id": "hacker-news-e3fd524c3c50",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "id": "hacker-news-a13d283d3b40",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-27T18:02:45.000Z",
+      "publishedAt": "2026-11-28T20:07:37.000Z",
       "rank": 7,
-      "score": 88.5,
-      "metric": "255 pts · 81 comments"
+      "score": 90,
+      "metric": "321 pts · 195 comments"
     },
     {
-      "id": "hacker-news-2734db335d86",
-      "title": "Atari Homebrew Awards Cancelled",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
+      "id": "hacker-news-8fe9f9b479f0",
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-28T02:03:25.000Z",
+      "publishedAt": "2026-11-29T00:09:06.000Z",
       "rank": 8,
-      "score": 91.9,
-      "metric": "133 pts · 119 comments"
+      "score": 90.8,
+      "metric": "42 pts · 11 comments"
     },
     {
-      "id": "hacker-news-2c3ac5a2eb65",
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "url": "https://progrium.github.io/9ux",
+      "id": "hacker-news-00b58e4385b8",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-27T21:48:14.000Z",
+      "publishedAt": "2026-11-28T10:37:40.000Z",
       "rank": 9,
-      "score": 86,
-      "metric": "93 pts · 24 comments"
+      "score": 82,
+      "metric": "936 pts · 362 comments"
     },
     {
-      "id": "hacker-news-1a83b02fbbf3",
-      "title": "Citroën Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+      "id": "hacker-news-bce64d4ac23d",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-11-27T03:10:19.000Z",
+      "publishedAt": "2026-11-28T17:12:25.000Z",
       "rank": 10,
-      "score": 77.9,
-      "metric": "151 pts · 50 comments"
+      "score": 82,
+      "metric": "212 pts · 82 comments"
     },
     {
       "id": "hugging-face-65f9a6336a49",
@@ -948,8 +948,8 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 1,
-      "score": 94.9,
-      "metric": "0 upvotes",
+      "score": 93.6,
+      "metric": "4 upvotes",
       "summary": "LayoutRecall is a multi-round 3D layout-controlled image editor that preserves object appearance across edits by storing and retrieving latents in 3D box coordinate systems and conditioning a FLUX.2 editor with geometry-aligned memory."
     },
     {
@@ -961,7 +961,7 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 2,
-      "score": 92.7,
+      "score": 91.4,
       "metric": "2 upvotes",
       "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural la"
     },
@@ -974,8 +974,8 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 3,
-      "score": 90.5,
-      "metric": "2 upvotes",
+      "score": 89.2,
+      "metric": "3 upvotes",
       "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain a"
     },
     {
@@ -987,8 +987,8 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 4,
-      "score": 88.3,
-      "metric": "0 upvotes",
+      "score": 87,
+      "metric": "1 upvotes",
       "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word "
     },
     {
@@ -1000,8 +1000,8 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 5,
-      "score": 86.1,
-      "metric": "4 upvotes",
+      "score": 84.8,
+      "metric": "6 upvotes",
       "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches"
     },
     {
@@ -1013,7 +1013,7 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 6,
-      "score": 83.9,
+      "score": 82.6,
       "metric": "1 upvotes",
       "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially compared to traditional BA where a good estimation is assumed. While recent meth"
     },
@@ -1026,7 +1026,7 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 7,
-      "score": 81.7,
+      "score": 80.4,
       "metric": "0 upvotes",
       "summary": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented. Every scheme in it has its own rank pattern, an invariant formed by the ranks of the factor matrices of a scheme, so all schemes are pairwise inequivalent. The schemes were obtai"
     },
@@ -1039,7 +1039,7 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 8,
-      "score": 79.5,
+      "score": 78.2,
       "metric": "1 upvotes",
       "summary": "Using frozen internal representations of tabular foundation models as financial dissimilarity measures in a spatial asset-pricing model yields positive estimated gains over direct disclosure distance once broad SEC filing data are included."
     },
@@ -1052,8 +1052,8 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 9,
-      "score": 77.3,
-      "metric": "2 upvotes",
+      "score": 76,
+      "metric": "3 upvotes",
       "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved. Choosing how to help requires distinguishing an established hazard from a condition that still needs verification, a distinction that binary safety lab"
     },
     {
@@ -1065,8 +1065,8 @@
       "category": "Research",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 10,
-      "score": 75.1,
-      "metric": "58 upvotes",
+      "score": 73.8,
+      "metric": "59 upvotes",
       "summary": "A tool called Vernier measures the smallest score difference a time-series forecasting leaderboard can distinguish, showing that most boards cannot separate top entries and that ranking order can change with pool composition."
     },
     {
@@ -1332,7 +1332,7 @@
       "category": "AI engineering",
       "publishedAt": "2026-11-28T03:45:59.000Z",
       "rank": 1,
-      "score": 99.7,
+      "score": 87.4,
       "summary": "November 27, 2026 — How frontier labs buy training data."
     },
     {
@@ -1344,7 +1344,7 @@
       "category": "AI engineering",
       "publishedAt": "2026-11-27T22:19:18.000Z",
       "rank": 2,
-      "score": 91.1,
+      "score": 84.2,
       "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger..."
     },
     {
@@ -1356,7 +1356,7 @@
       "category": "AI engineering",
       "publishedAt": "2026-11-26T23:02:48.000Z",
       "rank": 3,
-      "score": 82,
+      "score": 80.8,
       "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent"
     },
     {
@@ -1452,7 +1452,7 @@
       "category": "Business & economics",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "rank": 1,
-      "score": 90.9,
+      "score": 89.6,
       "summary": "After years of economic stagnation, the United Kingdom has an opportunity to renew its economic dynamism through investment.",
       "metric": "MGI research"
     },
@@ -1478,7 +1478,7 @@
       "category": "AI infrastructure",
       "publishedAt": "2026-11-27T15:54:59.000Z",
       "rank": 1,
-      "score": 96.9,
+      "score": 92.1,
       "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu"
     },
     {
@@ -1590,6 +1590,30 @@
       "summary": "Huawei Ascend 950PR Deep dive & µbenchmarks, DSv4.1 Flash Analysis, DeepSeek support for Ascend"
     },
     {
+      "id": "simon-willison-71c7aad5f1d4",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "sourceKey": "simon-willison",
+      "category": "Applied AI",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "rank": 1,
+      "score": 93.6,
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously )"
+    },
+    {
+      "id": "simon-willison-c1554ceee74e",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "source": "Simon Willison",
+      "sourceKey": "simon-willison",
+      "category": "Applied AI",
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "rank": 2,
+      "score": 88,
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Su"
+    },
+    {
       "id": "simon-willison-68cfb35a007a",
       "title": "datasette-charts 0.4a0",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
@@ -1597,8 +1621,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-27T23:57:17.000Z",
-      "rank": 1,
-      "score": 96.7,
+      "rank": 3,
+      "score": 84.5,
       "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up wi"
     },
     {
@@ -1609,8 +1633,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-27T00:26:17.000Z",
-      "rank": 2,
-      "score": 86.6,
+      "rank": 4,
+      "score": 80.8,
       "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette"
     },
     {
@@ -1621,8 +1645,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-26T15:09:31.000Z",
-      "rank": 3,
-      "score": 83.1,
+      "rank": 5,
+      "score": 78.6,
       "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostens"
     },
     {
@@ -1633,8 +1657,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-26T06:08:25.000Z",
-      "rank": 4,
-      "score": 80.8,
+      "rank": 6,
+      "score": 76.4,
       "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attrac"
     },
     {
@@ -1645,8 +1669,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-26T05:08:46.000Z",
-      "rank": 5,
-      "score": 78.6,
+      "rank": 7,
+      "score": 74.2,
       "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had"
     },
     {
@@ -1657,8 +1681,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-25T23:26:32.000Z",
-      "rank": 6,
-      "score": 76.4,
+      "rank": 8,
+      "score": 72,
       "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo fir"
     },
     {
@@ -1669,8 +1693,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-25T18:16:50.000Z",
-      "rank": 7,
-      "score": 74.2,
+      "rank": 9,
+      "score": 69.8,
       "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , wh"
     },
     {
@@ -1681,33 +1705,9 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-11-24T23:02:07.000Z",
-      "rank": 8,
-      "score": 72,
-      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going t"
-    },
-    {
-      "id": "simon-willison-f796e127a00b",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
-      "source": "Simon Willison",
-      "sourceKey": "simon-willison",
-      "category": "Applied AI",
-      "publishedAt": "2026-11-24T16:53:59.000Z",
-      "rank": 9,
-      "score": 69.8,
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbo"
-    },
-    {
-      "id": "simon-willison-7dbb1baace41",
-      "title": "datasette-charts 0.2a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2",
-      "source": "Simon Willison",
-      "sourceKey": "simon-willison",
-      "category": "Applied AI",
-      "publishedAt": "2026-11-24T06:07:19.000Z",
       "rank": 10,
       "score": 67.6,
-      "summary": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible. Following a link to a chart opens it with the suggestions collapsed for that visit. On table pages the panel now sits below the \"4,235 rows where country ="
+      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going t"
     },
     {
       "id": "stratechery-1029329280c6",
@@ -1830,6 +1830,66 @@
       "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery"
     },
     {
+      "id": "techcrunch-0b389e1aa504",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-11-28T22:28:01.000Z",
+      "rank": 1,
+      "score": 96.3,
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+    },
+    {
+      "id": "techcrunch-7441c59b5063",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "rank": 2,
+      "score": 92.9,
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "id": "techcrunch-da0dc6110f11",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "rank": 3,
+      "score": 89.2,
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "id": "techcrunch-70547830df95",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-11-28T16:43:39.000Z",
+      "rank": 4,
+      "score": 86.6,
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
+    },
+    {
+      "id": "techcrunch-3973f080fe72",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "rank": 5,
+      "score": 83.4,
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    },
+    {
       "id": "techcrunch-c881f1e71110",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
@@ -1837,8 +1897,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-11-26T20:03:54.000Z",
-      "rank": 1,
-      "score": 88.1,
+      "rank": 6,
+      "score": 76.4,
       "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
     },
     {
@@ -1849,8 +1909,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-11-26T20:00:00.000Z",
-      "rank": 2,
-      "score": 85.9,
+      "rank": 7,
+      "score": 74.2,
       "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy."
     },
     {
@@ -1861,8 +1921,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-11-26T19:31:50.000Z",
-      "rank": 3,
-      "score": 83.7,
+      "rank": 8,
+      "score": 72,
       "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform."
     },
     {
@@ -1873,8 +1933,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-11-26T17:00:00.000Z",
-      "rank": 4,
-      "score": 81.1,
+      "rank": 9,
+      "score": 69.8,
       "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate."
     },
     {
@@ -1885,202 +1945,142 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-11-26T16:00:00.000Z",
-      "rank": 5,
-      "score": 78.8,
+      "rank": 10,
+      "score": 67.6,
       "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
     },
     {
-      "id": "techcrunch-f27e0de9d097",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-11-25T22:44:32.000Z",
-      "rank": 6,
-      "score": 76.4,
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-    },
-    {
-      "id": "techcrunch-b6512f00b6c1",
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-11-25T20:56:44.000Z",
-      "rank": 7,
-      "score": 74.2,
-      "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority."
-    },
-    {
-      "id": "techcrunch-4c44ce30146b",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-11-25T20:03:27.000Z",
-      "rank": 8,
-      "score": 72,
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-    },
-    {
-      "id": "techcrunch-e7d7a2ca3b37",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-11-25T19:54:57.000Z",
-      "rank": 9,
-      "score": 69.8,
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
-    },
-    {
-      "id": "techcrunch-50c50c5241f3",
-      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-      "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-11-25T19:54:32.000Z",
-      "rank": 10,
-      "score": 67.6,
-      "summary": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall."
-    },
-    {
-      "id": "techmeme-42cce2c97e6d",
-      "title": "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus)",
-      "url": "https://www.techmeme.com/261127/p17",
+      "id": "techmeme-d277f8cd2305",
+      "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+      "url": "https://www.techmeme.com/261128/p11",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-28T03:35:05.000Z",
+      "publishedAt": "2026-11-29T02:40:09.000Z",
       "rank": 1,
-      "score": 103.7,
-      "summary": "Edwin / @edwinarbus : Anthropic says Claude doesn't silently sabotage work and that some user reports reflect “overcaution”, where Claude clings to self-imposed rules on long tasks — Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents "
+      "score": 103.8,
+      "summary": "Simon Willison / Simon Willison's Weblog : Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive — An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to "
     },
     {
-      "id": "techmeme-b8db44246c40",
-      "title": "How the MATCH Act could backfire by barring ASML from its ~350 immersion scanners in China, letting rivals service and reverse engineer them, and hire its staff (LithoWar)",
-      "url": "https://www.techmeme.com/261127/p16",
+      "id": "techmeme-b800e782f553",
+      "title": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
+      "url": "https://www.techmeme.com/261128/p10",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-28T02:00:01.000Z",
+      "publishedAt": "2026-11-28T21:20:01.000Z",
       "rank": 2,
-      "score": 98.8,
-      "summary": "LithoWar : How the MATCH Act could backfire by barring ASML from its ~350 immersion scanners in China, letting rivals service and reverse engineer them, and hire its staff — At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle "
+      "score": 95.5,
+      "summary": "Washington Post : Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program — In the early days of the Iran war, Musk was furious to learn of violations of his satellite internet"
     },
     {
-      "id": "techmeme-ea2a27d3d182",
-      "title": "US insurance giant Allstate has been suffering an outage since November 23, affecting its website and app; the company hasn't said what is causing the outage (Jean Eaglesham/Wall Street Journal)",
-      "url": "https://www.techmeme.com/261127/p15",
+      "id": "techmeme-a13dd8999e03",
+      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+      "url": "https://www.techmeme.com/261128/p9",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T23:30:02.000Z",
+      "publishedAt": "2026-11-28T19:30:01.000Z",
       "rank": 3,
-      "score": 94.2,
-      "summary": "Jean Eaglesham / Wall Street Journal : US insurance giant Allstate has been suffering an outage since November 23, affecting its website and app; the company hasn't said what is causing the outage — The multiday outage has left customers struggling to reach the insurer during one"
+      "score": 92.2,
+      "summary": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run pr"
     },
     {
-      "id": "techmeme-7cc4cda451bc",
-      "title": "Some users claim Claude is silently sabotaging projects, especially those involving ML work, but it's hard to prove because models are built to be proactive (Drew Breunig)",
-      "url": "https://www.techmeme.com/261127/p14",
+      "id": "techmeme-9a6e741277ae",
+      "title": "Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
+      "url": "https://www.techmeme.com/261128/p8",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T21:35:01.000Z",
+      "publishedAt": "2026-11-28T17:25:00.000Z",
       "rank": 4,
-      "score": 90.7,
-      "summary": "Drew Breunig : Some users claim Claude is silently sabotaging projects, especially those involving ML work, but it's hard to prove because models are built to be proactive — Is Claude Throwing the Game? — There's a recent spate of claims that Claude is silently sabotaging people'"
+      "score": 89,
+      "summary": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it — The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value over"
     },
     {
-      "id": "techmeme-8b087181b6e5",
-      "title": "Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more (Dwarkesh Patel/Dwarkesh Podcast)",
-      "url": "https://www.techmeme.com/261127/p13",
+      "id": "techmeme-a1a1be8d063a",
+      "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+      "url": "https://www.techmeme.com/261128/p7",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T20:15:01.000Z",
+      "publishedAt": "2026-11-28T16:15:03.000Z",
       "rank": 5,
-      "score": 87.7,
-      "summary": "Dwarkesh Patel / Dwarkesh Podcast : Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more — “If we pause now, people still won't understand what's at stake.” — New podcast episo"
+      "score": 86.4,
+      "summary": "Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom — Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge "
     },
     {
-      "id": "techmeme-c148c3556db1",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both (Financial Times)",
-      "url": "https://www.techmeme.com/261127/p12",
+      "id": "techmeme-124bcd705c84",
+      "title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+      "url": "https://www.techmeme.com/261128/p6",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T18:57:47.000Z",
+      "publishedAt": "2026-11-28T14:40:01.000Z",
       "rank": 6,
-      "score": 84.9,
-      "summary": "Financial Times : OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and “coercing and threatening” suppliers that work with both — The ChatGPT maker also accuses the tech giant of &lsquo;coercing and threatening&rsquo; suppliers who"
+      "score": 83.6,
+      "summary": "Joel Khalili / Wired : Q&A with Q.ANT CEO Michael F&ouml;rtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more — German company Q.ANT is trying to cut the amount of energy required to run AI models by u"
     },
     {
-      "id": "techmeme-8b2db1571276",
-      "title": "Sources: Verizon is in talks to buy fiber-optic broadband operator Fidium for ~$6B, as part of its goal to expand its network to 50M US homes and businesses (Financial Times)",
-      "url": "https://www.techmeme.com/261127/p11",
+      "id": "techmeme-28eaf88be621",
+      "title": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand (Martha Muir/Financial Times)",
+      "url": "https://www.techmeme.com/261128/p5",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T18:50:02.000Z",
+      "publishedAt": "2026-11-28T12:40:01.000Z",
       "rank": 7,
-      "score": 82.7,
-      "summary": "Financial Times : Sources: Verizon is in talks to buy fiber-optic broadband operator Fidium for ~$6B, as part of its goal to expand its network to 50M US homes and businesses — US group pursues company owned by Searchlight Capital and Canada's BCI in push to boost its presence in"
+      "score": 80.7,
+      "summary": "Martha Muir / Financial Times : Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand — Operators are using sensors and sophisticated software to eke out more capacity from i"
     },
     {
-      "id": "techmeme-a8b178b168c0",
-      "title": "European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels (Alexander Weber/Bloomberg)",
-      "url": "https://www.techmeme.com/261127/p10",
+      "id": "techmeme-07b5d86bc79a",
+      "title": "A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia's CEO (Erich Schwartzel/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261128/p4",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T18:15:00.000Z",
+      "publishedAt": "2026-11-28T07:40:01.000Z",
       "rank": 8,
-      "score": 80.2,
-      "summary": "Alexander Weber / Bloomberg : European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels — Euro-area workers are turning to artificial intelligence at a similar rate as their peer"
+      "score": 77.2,
+      "summary": "Erich Schwartzel / Wall Street Journal : A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia's CEO — As a longtime friend of the Nvidia CEO puts it, “Jensen will always pull a ra"
     },
     {
-      "id": "techmeme-89be0650b53f",
-      "title": "SAP confirms a cybersecurity incident; report: hackers obtained its staffers' authentication tokens, letting them copy and alter source code stored on GitHub (Eduard Kovacs/SecurityWeek)",
-      "url": "https://www.techmeme.com/261127/p9",
+      "id": "techmeme-0e470855d052",
+      "title": "Sweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Capital and others, taking its total funding to $450M+ (John Reynolds/Tech.eu)",
+      "url": "https://www.techmeme.com/261128/p3",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T16:35:08.000Z",
+      "publishedAt": "2026-11-28T06:45:01.000Z",
       "rank": 9,
-      "score": 77.3,
-      "summary": "Eduard Kovacs / SecurityWeek : SAP confirms a cybersecurity incident; report: hackers obtained its staffers' authentication tokens, letting them copy and alter source code stored on GitHub — SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen empl"
+      "score": 74.8,
+      "summary": "John Reynolds / Tech.eu : Sweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Capital and others, taking its total funding to $450M+ — Trustly has raised the funds from existing investors. — Swedish fintech Trustly today confirme"
     },
     {
-      "id": "techmeme-d5d34332620d",
-      "title": "The CMA says Meta made changes to Muse's ToS in the UK to reflect the country's consumer law; the terms give users far more protections than in the US (Joseph Bambridge/Politico)",
-      "url": "https://www.techmeme.com/261127/p8",
+      "id": "techmeme-b28f6b9e4246",
+      "title": "COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five (Eleanor Pringle/Fortune)",
+      "url": "https://www.techmeme.com/261128/p2",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-11-27T15:25:00.000Z",
+      "publishedAt": "2026-11-28T06:25:04.000Z",
       "rank": 10,
-      "score": 74.7,
-      "summary": "Joseph Bambridge / Politico : The CMA says Meta made changes to Muse's ToS in the UK to reflect the country's consumer law; the terms give users far more protections than in the US — The U.K. terms of service for Muse give consumers far more protection than in the U.S. — LONDON —"
+      "score": 72.5,
+      "summary": "Eleanor Pringle / Fortune : COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five — Reddit boasts engagement metrics that would be the envy of many other online platforms: Over"
     }
   ],
   "topTen": [
     "github-c6524b3bb676",
     "github-2046f5e50faf",
-    "hacker-news-db761872b666",
-    "hacker-news-77ab3d65a278",
-    "techmeme-42cce2c97e6d",
-    "latent-space-8850a83cf6f1",
-    "techmeme-b8db44246c40",
-    "semi-analysis-e7792bf08cf9",
-    "simon-willison-68cfb35a007a",
-    "hugging-face-65f9a6336a49"
+    "hacker-news-7e44fa4e8d4d",
+    "techmeme-d277f8cd2305",
+    "hacker-news-f6fa9fe3825f",
+    "techcrunch-0b389e1aa504",
+    "techmeme-b800e782f553",
+    "alpha-xiv-4ba8a3f5751f",
+    "hugging-face-65f9a6336a49",
+    "simon-willison-71c7aad5f1d4"
   ],
   "errors": [
     "blackrock-bii: BlackRock Investment Institute publications were not found",
