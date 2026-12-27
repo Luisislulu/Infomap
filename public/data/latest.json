@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T03:12:23.683Z",
-  "issueDate": "2026-12-26",
-  "issueNumber": "2026.12.26",
+  "generatedAt": "2026-12-27T02:41:58.335Z",
+  "issueDate": "2026-12-27",
+  "issueNumber": "2026.12.27",
   "sources": [
     {
       "key": "github",
@@ -182,30 +182,17 @@
   ],
   "items": [
     {
-      "id": "alpha-xiv-367901e0def4",
-      "title": "Capabilities of Gemini 4 in Medicine",
-      "url": "https://www.alphaxiv.org/abs/2612.38225",
+      "id": "alpha-xiv-a99a9f6b90f4",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://www.alphaxiv.org/abs/2612.41432",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2026-12-23T03:13:58.000Z",
+      "publishedAt": "2026-12-24T18:56:31.000Z",
       "rank": 1,
       "score": 93.6,
-      "metric": "62 votes · 2029 views",
-      "summary": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic hea"
-    },
-    {
-      "id": "alpha-xiv-2ce7e390700d",
-      "title": "Neural Network of Transformers",
-      "url": "https://www.alphaxiv.org/abs/2612.nnt",
-      "source": "alphaXiv",
-      "sourceKey": "alpha-xiv",
-      "category": "Research discovery",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "rank": 2,
-      "score": 91.4,
-      "metric": "51 votes · 2722 views",
-      "summary": "Transformers often fail to handle inputs longer than those seen in training, an ability called length generalisation. Looped Transformers improve this ability by reusing one block on a state carrying the whole computation. Inspired by brain areas that retain their own activity an"
+      "metric": "79 votes · 2837 views",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. "
     },
     {
       "id": "alpha-xiv-90ee90867496",
@@ -215,10 +202,23 @@
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
       "publishedAt": "2026-12-24T18:52:48.000Z",
-      "rank": 3,
-      "score": 90,
-      "metric": "4 votes · 104 views",
+      "rank": 2,
+      "score": 91.4,
+      "metric": "22 votes · 309 views",
       "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite "
+    },
+    {
+      "id": "alpha-xiv-aa547a4bd0fd",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://www.alphaxiv.org/abs/2612.39768",
+      "source": "alphaXiv",
+      "sourceKey": "alpha-xiv",
+      "category": "Research discovery",
+      "publishedAt": "2026-12-23T18:59:52.000Z",
+      "rank": 3,
+      "score": 89.2,
+      "metric": "21 votes · 519 views",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-h"
     },
     {
       "id": "alpha-xiv-425d9f1b793f",
@@ -230,21 +230,21 @@
       "publishedAt": "2026-12-23T18:52:51.000Z",
       "rank": 4,
       "score": 87,
-      "metric": "36 votes · 469 views",
+      "metric": "62 votes · 882 views",
       "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast bu"
     },
     {
-      "id": "alpha-xiv-aa547a4bd0fd",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "url": "https://www.alphaxiv.org/abs/2612.39768",
+      "id": "alpha-xiv-367901e0def4",
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://www.alphaxiv.org/abs/2612.38225",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2026-12-23T18:59:52.000Z",
+      "publishedAt": "2026-12-23T03:13:58.000Z",
       "rank": 5,
       "score": 84.8,
-      "metric": "5 votes · 192 views",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-h"
+      "metric": "105 votes · 2617 views",
+      "summary": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic hea"
     },
     {
       "id": "alpha-xiv-3ecd314c676d",
@@ -255,8 +255,8 @@
       "category": "Research discovery",
       "publishedAt": "2026-12-24T18:59:37.000Z",
       "rank": 6,
-      "score": 83.4,
-      "metric": "7 votes · 94 views",
+      "score": 82.6,
+      "metric": "18 votes · 220 views",
       "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w"
     },
     {
@@ -268,48 +268,61 @@
       "category": "Research discovery",
       "publishedAt": "2026-12-24T14:32:00.000Z",
       "rank": 7,
-      "score": 80.6,
-      "metric": "3 votes · 93 views",
+      "score": 80.4,
+      "metric": "20 votes · 224 views",
       "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-of"
     },
     {
-      "id": "alpha-xiv-a99a9f6b90f4",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "https://www.alphaxiv.org/abs/2612.41432",
+      "id": "alpha-xiv-c3215f24b51b",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://www.alphaxiv.org/abs/2612.41332",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2026-12-24T18:56:31.000Z",
+      "publishedAt": "2026-12-24T17:55:10.000Z",
       "rank": 8,
-      "score": 79,
-      "metric": "2 votes · 108 views",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. "
+      "score": 78.2,
+      "metric": "5 votes · 70 views",
+      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question th"
     },
     {
-      "id": "alpha-xiv-21ef80e8f6a5",
-      "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
-      "url": "https://www.alphaxiv.org/abs/2612.39090",
+      "id": "alpha-xiv-2ce7e390700d",
+      "title": "Neural Network of Transformers",
+      "url": "https://www.alphaxiv.org/abs/2612.nnt",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2026-12-23T13:31:00.000Z",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
       "rank": 9,
       "score": 76,
-      "metric": "21 votes · 205 views",
-      "summary": "Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics, and persistent map consist"
+      "metric": "85 votes · 3103 views",
+      "summary": "Transformers often fail to handle inputs longer than those seen in training, an ability called length generalisation. Looped Transformers improve this ability by reusing one block on a state carrying the whole computation. Inspired by brain areas that retain their own activity an"
     },
     {
-      "id": "alpha-xiv-71f7a6c334f8",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "url": "https://www.alphaxiv.org/abs/2612.41456",
+      "id": "alpha-xiv-73e67fc623ea",
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "https://www.alphaxiv.org/abs/2612.41447",
       "source": "alphaXiv",
       "sourceKey": "alpha-xiv",
       "category": "Research discovery",
-      "publishedAt": "2026-12-24T18:59:56.000Z",
+      "publishedAt": "2026-12-24T18:59:21.000Z",
       "rank": 10,
-      "score": 74.6,
-      "metric": "2 votes · 74 views",
-      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) out"
+      "score": 73.8,
+      "metric": "9 votes · 94 views",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity al"
+    },
+    {
+      "id": "apollo-daily-spark-e9049aca50ba",
+      "title": "Consumers Expect Stagflation",
+      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/consumers-expect-stagflation",
+      "source": "Apollo Daily Spark",
+      "sourceKey": "apollo-daily-spark",
+      "category": "Macro & markets",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "rank": 1,
+      "score": 93.5,
+      "metric": "Macroeconomic Indicators & Trends",
+      "summary": "The New York Fed’s latest survey shows consumers expect both higher unemployment and higher inflation, a stagflation signal that points to upward pressure on rates and downward pressure on the S&P 500, see charts below."
     },
     {
       "id": "apollo-daily-spark-d9c72df9382a",
@@ -319,8 +332,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-24T00:00:00.000Z",
-      "rank": 1,
-      "score": 91.8,
+      "rank": 2,
+      "score": 89.6,
       "metric": "Macroeconomic Indicators & Trends",
       "summary": "Between 2010 and 2025, EU power demand fell by around 6% as a result of de-industrialization, efficiency gains and the energy crisis after the invasion of Ukraine."
     },
@@ -332,8 +345,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "rank": 2,
-      "score": 89.6,
+      "rank": 3,
+      "score": 87.4,
       "metric": "Macroeconomic Indicators & Trends",
       "summary": "The ongoing manufacturing boom is not in T-shirts or socks."
     },
@@ -345,8 +358,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "rank": 3,
-      "score": 87.4,
+      "rank": 4,
+      "score": 85.2,
       "metric": "Financial Markets & Risk Dynamics",
       "summary": "It is often suggested that the dollar is becoming less important in the global economy."
     },
@@ -358,8 +371,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "rank": 4,
-      "score": 85.2,
+      "rank": 5,
+      "score": 83,
       "metric": "Global & Geopolitical Developments",
       "summary": "Global surface temperatures hit a record high in 2026, and forecasts from the UK's Met Office (the national meteorological service) suggest 2027 could push even higher, a trajectory with significant implications for infrastructure, insurance and climate-exposed assets."
     },
@@ -371,8 +384,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-20T00:00:00.000Z",
-      "rank": 5,
-      "score": 83,
+      "rank": 6,
+      "score": 80.8,
       "metric": "Monetary & Fiscal Policy",
       "summary": "With interest rates rising in Japan, households have doubled their holdings of JGBs, see chart below."
     },
@@ -384,8 +397,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-19T00:00:00.000Z",
-      "rank": 6,
-      "score": 80.8,
+      "rank": 7,
+      "score": 78.6,
       "metric": "Macroeconomic Indicators & Trends",
       "summary": "About 60% of the US adult population have a retirement account such as a 401(k) or IRA, and equities account for 75% of 401(k) assets, see chart below."
     },
@@ -397,8 +410,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 7,
-      "score": 78.6,
+      "rank": 8,
+      "score": 76.4,
       "metric": "Macroeconomic Indicators & Trends",
       "summary": "For most of the past two decades, Europe’s challenge has been too little investment."
     },
@@ -410,8 +423,8 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "rank": 8,
-      "score": 76.4,
+      "rank": 9,
+      "score": 74.2,
       "metric": "Macroeconomic Indicators & Trends",
       "summary": "There are two AI bubble risks playing out in parallel, one in the real economy and one in asset prices."
     },
@@ -423,23 +436,10 @@
       "sourceKey": "apollo-daily-spark",
       "category": "Macro & markets",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "rank": 9,
-      "score": 74.2,
-      "metric": "Macroeconomic Indicators & Trends",
-      "summary": "With AI currently accounting for more than 1% of GDP growth, the outlook for AI spending has become unusually important for the Fed and markets."
-    },
-    {
-      "id": "apollo-daily-spark-8374543c4fd9",
-      "title": "Key Topics for Investors in 2027",
-      "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/key-topics-for-investors-in-2027",
-      "source": "Apollo Daily Spark",
-      "sourceKey": "apollo-daily-spark",
-      "category": "Macro & markets",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
       "rank": 10,
       "score": 72,
       "metric": "Macroeconomic Indicators & Trends",
-      "summary": "The two stories most likely to shape markets in 2027 are whether AI investment translates into real productivity gains, and whether the Fed will hold rates higher as that plays out."
+      "summary": "With AI currently accounting for more than 1% of GDP growth, the outlook for AI spending has become unusually important for the Fed and markets."
     },
     {
       "id": "blackrock-bii-8c3c11745577",
@@ -553,68 +553,26 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
       "rank": 1,
       "score": 116,
-      "metric": "Python · 950 stars today",
+      "metric": "Python · 1,276 stars today",
       "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "titleZh": "Thysrael / Horizon"
     },
     {
-      "id": "github-97c28dfefe84",
-      "title": "ccch1mneyyy / dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "id": "github-89c956ab1bb3",
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
       "rank": 2,
       "score": 113.8,
-      "metric": "Dart · 2,375 stars today",
-      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "titleZh": "ccch1mneyyy / dsh-Go"
-    },
-    {
-      "id": "github-8ce43c5a1e76",
-      "title": "google-gemini / demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "source": "GitHub Trending",
-      "sourceKey": "github",
-      "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
-      "rank": 3,
-      "score": 111.6,
-      "metric": "JavaScript · 870 stars today",
-      "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "titleZh": "google-gemini / demolab"
-    },
-    {
-      "id": "github-f7cfdfd7bcc3",
-      "title": "alibaba / open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "source": "GitHub Trending",
-      "sourceKey": "github",
-      "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
-      "rank": 4,
-      "score": 109.4,
-      "metric": "Go · 469 stars today",
-      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "titleZh": "alibaba / open-code-review"
-    },
-    {
-      "id": "github-76bc22047c36",
-      "title": "mlflow / mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "source": "GitHub Trending",
-      "sourceKey": "github",
-      "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
-      "rank": 5,
-      "score": 107.2,
-      "metric": "Python · 69 stars today",
-      "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "titleZh": "mlflow / mlflow"
+      "metric": "Python · 512 stars today",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "titleZh": "0x0funky / agent-sprite-forge"
     },
     {
       "id": "github-5f850bcb52e1",
@@ -623,12 +581,26 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
-      "rank": 6,
-      "score": 105,
-      "metric": "Python · 1,962 stars today",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
+      "rank": 3,
+      "score": 111.6,
+      "metric": "Python · 1,299 stars today",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "titleZh": "nextlevelbuilder / ui-ux-pro-max-skill"
+    },
+    {
+      "id": "github-d4569617c6a2",
+      "title": "google / or-tools",
+      "url": "https://github.com/google/or-tools",
+      "source": "GitHub Trending",
+      "sourceKey": "github",
+      "category": "Open source",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
+      "rank": 4,
+      "score": 109.4,
+      "metric": "C++ · 207 stars today",
+      "summary": "Google's Operations Research tools:",
+      "titleZh": "google / or-tools"
     },
     {
       "id": "github-46def5ec6933",
@@ -637,54 +609,81 @@
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
-      "rank": 7,
-      "score": 102.8,
-      "metric": "Python · 1,504 stars today",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
+      "rank": 5,
+      "score": 107.2,
+      "metric": "Python · 1,380 stars today",
       "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "titleZh": "kalil0321 / reverse-api-engineer"
     },
     {
-      "id": "github-2f12dfd6c148",
-      "title": "Gamer92000 / echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "id": "github-7773ad411618",
+      "title": "anthropics / claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
+      "rank": 6,
+      "score": 105,
+      "metric": "TypeScript · 253 stars today",
+      "titleZh": "anthropics / claude-code-action"
+    },
+    {
+      "id": "github-3def475be658",
+      "title": "thesysdev / openui",
+      "url": "https://github.com/thesysdev/openui",
+      "source": "GitHub Trending",
+      "sourceKey": "github",
+      "category": "Open source",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
+      "rank": 7,
+      "score": 102.8,
+      "metric": "TypeScript · 938 stars today",
+      "summary": "The Open Standard for Generative UI",
+      "titleZh": "thesysdev / openui"
+    },
+    {
+      "id": "github-f7cfdfd7bcc3",
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "GitHub Trending",
+      "sourceKey": "github",
+      "category": "Open source",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
       "rank": 8,
       "score": 100.6,
-      "metric": "C · 281 stars today",
-      "summary": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, n",
-      "titleZh": "Gamer92000 / echo-dot-assist"
+      "metric": "Go · 433 stars today",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "titleZh": "alibaba / open-code-review"
     },
     {
-      "id": "github-2bfd1ae37738",
-      "title": "ccch1mneyyy / dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "id": "github-8ce43c5a1e76",
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
       "rank": 9,
       "score": 98.4,
-      "metric": "TypeScript · 83 stars today",
-      "summary": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "titleZh": "ccch1mneyyy / dsh-TUI"
+      "metric": "JavaScript · 740 stars today",
+      "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "titleZh": "google-gemini / demolab"
     },
     {
-      "id": "github-1b46258de128",
-      "title": "pydantic / monty",
-      "url": "https://github.com/pydantic/monty",
+      "id": "github-4ff2ea89060b",
+      "title": "future-agi / future-agi",
+      "url": "https://github.com/future-agi/future-agi",
       "source": "GitHub Trending",
       "sourceKey": "github",
       "category": "Open source",
-      "publishedAt": "2026-12-26T03:12:23.683Z",
+      "publishedAt": "2026-12-27T02:41:58.335Z",
       "rank": 10,
       "score": 96.2,
-      "metric": "Rust · 294 stars today",
-      "summary": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "titleZh": "pydantic / monty"
+      "metric": "Python · 906 stars today",
+      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "titleZh": "future-agi / future-agi"
     },
     {
       "id": "goldman-sachs-2e820fc262fe",
@@ -820,124 +819,124 @@
       "summaryZh": "根据高盛研究，提高社会流动性不仅是重要目标，也可能带来经济效益。"
     },
     {
-      "id": "hacker-news-32346b4cda59",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0",
+      "id": "hacker-news-a9af9ae6594c",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
       "rank": 1,
-      "score": 102.4,
-      "metric": "798 pts · 273 comments"
+      "score": 101.9,
+      "metric": "808 pts · 342 comments"
     },
     {
-      "id": "hacker-news-99d53d2722ea",
-      "title": "Dolphin Progress Release 2612",
-      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612",
+      "id": "hacker-news-5147fdfd787c",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-26T00:37:41.000Z",
+      "publishedAt": "2026-12-26T21:18:28.000Z",
       "rank": 2,
-      "score": 105.3,
-      "metric": "54 pts · 13 comments"
+      "score": 102.5,
+      "metric": "123 pts · 27 comments"
     },
     {
-      "id": "hacker-news-fd1532bd72be",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "id": "hacker-news-84fcbe850f54",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-26T01:55:21.000Z",
+      "publishedAt": "2026-12-26T20:44:20.000Z",
       "rank": 3,
-      "score": 105.3,
-      "metric": "48 pts · 45 comments"
+      "score": 99.9,
+      "metric": "136 pts · 41 comments"
     },
     {
-      "id": "hacker-news-b10eee39ed43",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
+      "id": "hacker-news-76ae0a6247fe",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T19:53:20.000Z",
+      "publishedAt": "2026-12-26T15:10:46.000Z",
       "rank": 4,
-      "score": 96.8,
-      "metric": "201 pts · 383 comments"
+      "score": 94.8,
+      "metric": "1365 pts · 985 comments"
     },
     {
-      "id": "hacker-news-43bbe3d2f124",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "id": "hacker-news-fdd0c2b65654",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "publishedAt": "2026-12-26T00:31:37.000Z",
       "rank": 5,
-      "score": 97.2,
-      "metric": "97 pts · 54 comments"
+      "score": 88.8,
+      "metric": "265 pts · 62 comments"
     },
     {
-      "id": "hacker-news-bb1b0b527350",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop",
+      "id": "hacker-news-4bc9c7aa43fc",
+      "title": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "publishedAt": "2026-12-26T23:19:56.000Z",
       "rank": 6,
-      "score": 90.5,
-      "metric": "301 pts · 111 comments"
+      "score": 95.6,
+      "metric": "35 pts · 6 comments"
     },
     {
-      "id": "hacker-news-1f76b7fe38f6",
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "id": "hacker-news-90622cda4b1e",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "url": "https://ratspace.io",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T22:34:07.000Z",
+      "publishedAt": "2026-12-25T08:42:21.000Z",
       "rank": 7,
-      "score": 92.1,
-      "metric": "60 pts · 18 comments"
+      "score": 82.6,
+      "metric": "30 pts · 7 comments"
     },
     {
-      "id": "hacker-news-8449cb591dc1",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss",
+      "id": "hacker-news-af8d9a3bc99e",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "publishedAt": "2026-12-26T06:07:48.000Z",
       "rank": 8,
-      "score": 87.3,
-      "metric": "129 pts · 7 comments"
+      "score": 83.3,
+      "metric": "177 pts · 46 comments"
     },
     {
-      "id": "hacker-news-f620fcba7fd7",
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2",
+      "id": "hacker-news-c0e7367c6d10",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "publishedAt": "2026-12-26T14:51:39.000Z",
       "rank": 9,
-      "score": 85.9,
-      "metric": "108 pts · 61 comments"
+      "score": 83.7,
+      "metric": "289 pts · 326 comments"
     },
     {
-      "id": "hacker-news-e06f5204c3ed",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
+      "id": "hacker-news-f97e61c545ad",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "source": "Hacker News",
       "sourceKey": "hacker-news",
       "category": "Community",
-      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "publishedAt": "2026-12-26T17:35:31.000Z",
       "rank": 10,
-      "score": 84,
-      "metric": "131 pts · 68 comments"
+      "score": 82.7,
+      "metric": "151 pts · 74 comments"
     },
     {
       "id": "hugging-face-5f9ddc63f24c",
@@ -948,7 +947,7 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 1,
-      "score": 95.2,
+      "score": 93.6,
       "metric": "0 upvotes",
       "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when c"
     },
@@ -961,8 +960,8 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 2,
-      "score": 93,
-      "metric": "1 upvotes",
+      "score": 91.4,
+      "metric": "2 upvotes",
       "summary": "CondKD reformulates knowledge distillation as conditional generation of teacher representations from student representations, using Split Tokenization and Distribution Contraction to enable stable unsupervised and supervised training, improving accuracy and efficiency."
     },
     {
@@ -974,8 +973,8 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 3,
-      "score": 90.8,
-      "metric": "9 upvotes",
+      "score": 89.2,
+      "metric": "10 upvotes",
       "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, w"
     },
     {
@@ -987,8 +986,8 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 4,
-      "score": 88.6,
-      "metric": "101 upvotes",
+      "score": 87,
+      "metric": "181 upvotes",
       "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer."
     },
     {
@@ -1000,7 +999,7 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 5,
-      "score": 86.4,
+      "score": 84.8,
       "metric": "2 upvotes",
       "summary": "Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them, so reliable auditing requires behavioral counterfactuals and mechanistic inspection."
     },
@@ -1013,7 +1012,7 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 6,
-      "score": 84.2,
+      "score": 82.6,
       "metric": "3 upvotes",
       "summary": "Language models lack privileged introspective access to their stereotype bias, instead simulating a shared assistant persona, so bias self-reports should be validated against external observers and behavioral tests."
     },
@@ -1026,8 +1025,8 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 7,
-      "score": 82,
-      "metric": "3 upvotes",
+      "score": 80.4,
+      "metric": "4 upvotes",
       "summary": "A matched benchmark of accepted papers shows that LLM reviewers tend to favor LLM-rewritten manuscripts over human-written versions, with acceptance-maximizing rewrites shifting scores toward higher Contribution but not clearer Soundness."
     },
     {
@@ -1039,7 +1038,7 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 8,
-      "score": 79.8,
+      "score": 78.2,
       "metric": "2 upvotes",
       "summary": "World2Code integrates video diffusion generation with inverse code world modeling to produce controllable, causally consistent interactive 3D worlds from monocular or generated videos."
     },
@@ -1052,7 +1051,7 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 9,
-      "score": 77.6,
+      "score": 76,
       "metric": "1 upvotes",
       "summary": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compa"
     },
@@ -1065,7 +1064,7 @@
       "category": "Research",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "rank": 10,
-      "score": 75.4,
+      "score": 73.8,
       "metric": "2 upvotes",
       "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 stand"
     },
@@ -1324,6 +1323,18 @@
       "summary": "Last week coined the term “Black October“ after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize."
     },
     {
+      "id": "latent-space-a7f60aba24dc",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2",
+      "source": "Latent Space",
+      "sourceKey": "latent-space",
+      "category": "AI engineering",
+      "publishedAt": "2026-12-26T23:44:20.000Z",
+      "rank": 1,
+      "score": 96.4,
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b..."
+    },
+    {
       "id": "latent-space-a32d39abb7d4",
       "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
       "url": "https://latent.space/p/greptile",
@@ -1331,8 +1342,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-24T19:22:22.000Z",
-      "rank": 1,
-      "score": 86.1,
+      "rank": 2,
+      "score": 83,
       "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
     },
     {
@@ -1343,8 +1354,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-24T08:09:05.000Z",
-      "rank": 2,
-      "score": 83,
+      "rank": 3,
+      "score": 80.8,
       "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
     },
     {
@@ -1355,8 +1366,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-23T15:00:00.000Z",
-      "rank": 3,
-      "score": 80.8,
+      "rank": 4,
+      "score": 78.6,
       "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
     },
     {
@@ -1367,8 +1378,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-23T07:44:11.000Z",
-      "rank": 4,
-      "score": 78.6,
+      "rank": 5,
+      "score": 76.4,
       "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
     },
     {
@@ -1379,8 +1390,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-22T03:18:21.000Z",
-      "rank": 5,
-      "score": 76.4,
+      "rank": 6,
+      "score": 74.2,
       "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards."
     },
     {
@@ -1391,8 +1402,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-21T19:58:55.000Z",
-      "rank": 6,
-      "score": 74.2,
+      "rank": 7,
+      "score": 72,
       "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans"
     },
     {
@@ -1403,8 +1414,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-21T16:00:00.000Z",
-      "rank": 7,
-      "score": 72,
+      "rank": 8,
+      "score": 69.8,
       "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y..."
     },
     {
@@ -1415,8 +1426,8 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-19T06:17:33.000Z",
-      "rank": 8,
-      "score": 69.8,
+      "rank": 9,
+      "score": 67.6,
       "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
     },
     {
@@ -1427,21 +1438,9 @@
       "sourceKey": "latent-space",
       "category": "AI engineering",
       "publishedAt": "2026-12-18T17:59:00.000Z",
-      "rank": 9,
-      "score": 67.6,
-      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
-    },
-    {
-      "id": "latent-space-8fff96b7d482",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "url": "https://latent.space/p/atlassian",
-      "source": "Latent Space",
-      "sourceKey": "latent-space",
-      "category": "AI engineering",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
       "rank": 10,
       "score": 65.4,
-      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
     },
     {
       "id": "mckinsey-mgi-1b3c459f5e89",
@@ -1603,6 +1602,18 @@
       "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well"
     },
     {
+      "id": "simon-willison-dd8a7e0f9141",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "source": "Simon Willison",
+      "sourceKey": "simon-willison",
+      "category": "Applied AI",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "rank": 1,
+      "score": 90.1,
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the m"
+    },
+    {
       "id": "simon-willison-e0030dd62824",
       "title": "Pelican brass band Christmas carols",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
@@ -1610,8 +1621,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-25T15:45:33.000Z",
-      "rank": 1,
-      "score": 93,
+      "rank": 2,
+      "score": 85.6,
       "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
     },
     {
@@ -1622,9 +1633,21 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-25T11:31:54.000Z",
-      "rank": 2,
-      "score": 89.4,
+      "rank": 3,
+      "score": 83,
       "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat"
+    },
+    {
+      "id": "simon-willison-e1d75e375dd7",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "source": "Simon Willison",
+      "sourceKey": "simon-willison",
+      "category": "Applied AI",
+      "publishedAt": "2026-12-25T08:57:27.000Z",
+      "rank": 4,
+      "score": 80.8,
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette"
     },
     {
       "id": "simon-willison-59d5a3eff443",
@@ -1634,8 +1657,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-24T22:58:15.000Z",
-      "rank": 3,
-      "score": 84.4,
+      "rank": 5,
+      "score": 78.6,
       "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with"
     },
     {
@@ -1646,8 +1669,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-23T23:55:15.000Z",
-      "rank": 4,
-      "score": 80.8,
+      "rank": 6,
+      "score": 76.4,
       "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly an"
     },
     {
@@ -1658,8 +1681,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-23T10:29:47.000Z",
-      "rank": 5,
-      "score": 78.6,
+      "rank": 7,
+      "score": 74.2,
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code"
     },
     {
@@ -1670,8 +1693,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-22T23:58:27.000Z",
-      "rank": 6,
-      "score": 76.4,
+      "rank": 8,
+      "score": 72,
       "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fi"
     },
     {
@@ -1682,8 +1705,8 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-22T23:57:20.000Z",
-      "rank": 7,
-      "score": 74.2,
+      "rank": 9,
+      "score": 69.8,
       "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
     },
     {
@@ -1694,33 +1717,9 @@
       "sourceKey": "simon-willison",
       "category": "Applied AI",
       "publishedAt": "2026-12-22T23:53:09.000Z",
-      "rank": 8,
-      "score": 72,
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
-    },
-    {
-      "id": "simon-willison-0528f9c21a41",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
-      "source": "Simon Willison",
-      "sourceKey": "simon-willison",
-      "category": "Applied AI",
-      "publishedAt": "2026-12-22T23:49:26.000Z",
-      "rank": 9,
-      "score": 69.8,
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large respon"
-    },
-    {
-      "id": "simon-willison-cc61d6e21455",
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
-      "source": "Simon Willison",
-      "sourceKey": "simon-willison",
-      "category": "Applied AI",
-      "publishedAt": "2026-12-21T23:59:32.000Z",
       "rank": 10,
       "score": 67.6,
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previo"
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
     },
     {
       "id": "stratechery-f4fcf56799fe",
@@ -1843,6 +1842,66 @@
       "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify."
     },
     {
+      "id": "techcrunch-91b43cc492d4",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "rank": 1,
+      "score": 96.5,
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
+    {
+      "id": "techcrunch-0b45e3586a88",
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-12-26T20:56:38.000Z",
+      "rank": 2,
+      "score": 93.8,
+      "summary": "There’s been a sharp downturn in the financial prospects for most influencers."
+    },
+    {
+      "id": "techcrunch-fc0b80cb7d7c",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "rank": 3,
+      "score": 90.1,
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
+      "id": "techcrunch-55f67c03b1d6",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "rank": 4,
+      "score": 86.7,
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
+    },
+    {
+      "id": "techcrunch-5fb781c5e6ac",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "category": "Startups & venture",
+      "publishedAt": "2026-12-26T15:00:00.000Z",
+      "rank": 5,
+      "score": 84.1,
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories."
+    },
+    {
       "id": "techcrunch-9511fc155b2f",
       "title": "A look back at the European unicorns of 2026",
       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
@@ -1850,8 +1909,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-12-25T23:45:00.000Z",
-      "rank": 1,
-      "score": 98.1,
+      "rank": 6,
+      "score": 78.1,
       "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week."
     },
     {
@@ -1862,8 +1921,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-12-25T23:25:29.000Z",
-      "rank": 2,
-      "score": 95.5,
+      "rank": 7,
+      "score": 75.8,
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
     },
     {
@@ -1874,8 +1933,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-12-24T22:32:42.000Z",
-      "rank": 3,
-      "score": 84.4,
+      "rank": 8,
+      "score": 72,
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
     },
     {
@@ -1886,8 +1945,8 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-12-24T16:38:02.000Z",
-      "rank": 4,
-      "score": 81.3,
+      "rank": 9,
+      "score": 69.8,
       "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
     },
     {
@@ -1898,202 +1957,142 @@
       "sourceKey": "techcrunch",
       "category": "Startups & venture",
       "publishedAt": "2026-12-24T16:01:28.000Z",
-      "rank": 5,
-      "score": 79,
+      "rank": 10,
+      "score": 67.6,
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
     },
     {
-      "id": "techcrunch-6bab177159c0",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-12-24T15:40:17.000Z",
-      "rank": 6,
-      "score": 76.7,
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms."
-    },
-    {
-      "id": "techcrunch-030bc2c4c896",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "rank": 7,
-      "score": 74.5,
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    },
-    {
-      "id": "techcrunch-e7ebe7d26d66",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-12-24T13:45:26.000Z",
-      "rank": 8,
-      "score": 72.1,
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
-    },
-    {
-      "id": "techcrunch-fa035a94507e",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "rank": 9,
-      "score": 69.8,
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-    },
-    {
-      "id": "techcrunch-d18c6fcf6d65",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "category": "Startups & venture",
-      "publishedAt": "2026-12-23T19:27:01.000Z",
-      "rank": 10,
-      "score": 67.6,
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards."
-    },
-    {
-      "id": "techmeme-ba4d5eac9e74",
-      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
-      "url": "https://www.techmeme.com/261225/p16",
+      "id": "techmeme-39adeae54b26",
+      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p10",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-26T02:50:01.000Z",
+      "publishedAt": "2026-12-27T01:10:01.000Z",
       "rank": 1,
-      "score": 106,
-      "summary": "Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that"
+      "score": 103,
+      "summary": "Christine Murray / Financial Times : A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports — US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants "
     },
     {
-      "id": "techmeme-f3c680c16b9c",
-      "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
-      "url": "https://www.techmeme.com/261225/p15",
+      "id": "techmeme-7074214175a2",
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "url": "https://www.techmeme.com/261226/p9",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-26T01:15:02.000Z",
+      "publishedAt": "2026-12-26T20:10:03.000Z",
       "rank": 2,
-      "score": 100.1,
-      "summary": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates — Not so long ago, anyone with an iPhone and a personality could rack up a decent social-med"
+      "score": 95.5,
+      "summary": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry — Traditionally over the holiday season I tend to take some time out a"
     },
     {
-      "id": "techmeme-12d37a7cbea7",
-      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
-      "url": "https://www.techmeme.com/261225/p14",
+      "id": "techmeme-3529bcc72f1e",
+      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p8",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T22:40:00.000Z",
+      "publishedAt": "2026-12-26T18:01:17.000Z",
       "rank": 3,
-      "score": 94.8,
-      "summary": "Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Pro"
+      "score": 92.1,
+      "summary": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated — Surveys show more are using generative AI tools for promotional materials — but cus"
     },
     {
-      "id": "techmeme-76e13d68d9e0",
-      "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
-      "url": "https://www.techmeme.com/261225/p13",
+      "id": "techmeme-defc74fa0caf",
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "url": "https://www.techmeme.com/261226/p7",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T21:05:01.000Z",
+      "publishedAt": "2026-12-26T15:55:00.000Z",
       "rank": 4,
-      "score": 91.4,
-      "summary": "Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion — You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new "
+      "score": 88.9,
+      "summary": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but rev"
     },
     {
-      "id": "techmeme-1c06300bb6f0",
-      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
-      "url": "https://www.techmeme.com/261225/p12",
+      "id": "techmeme-d6e566a98c30",
+      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p6",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T19:10:01.000Z",
+      "publishedAt": "2026-12-26T12:30:16.000Z",
       "rank": 5,
-      "score": 88,
-      "summary": "Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 — Google security researchers discovered a backdoor planted a year ago in Debian's A"
+      "score": 85.5,
+      "summary": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more — For a dismal reminder of our moral shortcomings, look no further than how humans treat animals"
     },
     {
-      "id": "techmeme-a491337608ce",
-      "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
-      "url": "https://www.techmeme.com/261225/p11",
+      "id": "techmeme-b373788b5612",
+      "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261226/p5",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T17:25:01.000Z",
+      "publishedAt": "2026-12-26T07:30:13.000Z",
       "rank": 6,
-      "score": 84.9,
-      "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years — China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way "
+      "score": 81.9,
+      "summary": "Wall Street Journal : A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is t"
     },
     {
-      "id": "techmeme-755bf910e239",
-      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
-      "url": "https://www.techmeme.com/261225/p10",
+      "id": "techmeme-9e2ad8705af5",
+      "title": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p4",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T15:35:01.000Z",
+      "publishedAt": "2026-12-26T06:55:01.000Z",
       "rank": 7,
-      "score": 82,
-      "summary": "Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon pro"
+      "score": 79.5,
+      "summary": "Josh Spero / Financial Times : Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail — Lawyers and advisers warn of rising number of incidents ranging from outsiders taking "
     },
     {
-      "id": "techmeme-7dd50b17c4fa",
-      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
-      "url": "https://www.techmeme.com/261225/p9",
+      "id": "techmeme-3f64df9b36db",
+      "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+      "url": "https://www.techmeme.com/261226/p3",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T14:35:00.000Z",
+      "publishedAt": "2026-12-26T06:40:01.000Z",
       "rank": 8,
-      "score": 79.4,
-      "summary": "Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals — Cointelegraph is committed to independent, transparent journalism. This news article is produced "
+      "score": 77.3,
+      "summary": "Lara O'Reilly / Business Insider : Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offe"
     },
     {
-      "id": "techmeme-0d87adfed8a3",
-      "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
-      "url": "https://www.techmeme.com/261225/p8",
+      "id": "techmeme-63e5f1fb9048",
+      "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p2",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T14:20:01.000Z",
+      "publishedAt": "2026-12-26T06:05:00.000Z",
       "rank": 9,
-      "score": 77.1,
-      "summary": "Reuters : China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship” — US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's acc"
+      "score": 74.9,
+      "summary": "Bloomberg : Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artifici"
     },
     {
-      "id": "techmeme-91200359f0bc",
-      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
-      "url": "https://www.techmeme.com/261225/p7",
+      "id": "techmeme-2fb48eccef5d",
+      "title": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p1",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "category": "Technology news",
-      "publishedAt": "2026-12-25T13:05:01.000Z",
+      "publishedAt": "2026-12-26T05:55:01.000Z",
       "rank": 10,
-      "score": 74.5,
-      "summary": "The Information : Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work — Months after the White House abandoned an effort to create a self-regulatory organization for the AI in"
+      "score": 72.7,
+      "summary": "Rafe Rosner-Uddin / Financial Times : Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites — Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue O"
     }
   ],
   "topTen": [
     "github-9490666391e9",
-    "github-97c28dfefe84",
-    "techmeme-ba4d5eac9e74",
-    "hacker-news-99d53d2722ea",
-    "hacker-news-fd1532bd72be",
-    "techmeme-f3c680c16b9c",
-    "techcrunch-9511fc155b2f",
-    "techcrunch-c29ce0efef08",
-    "hugging-face-5f9ddc63f24c",
-    "alpha-xiv-367901e0def4"
+    "github-89c956ab1bb3",
+    "techmeme-39adeae54b26",
+    "hacker-news-5147fdfd787c",
+    "hacker-news-a9af9ae6594c",
+    "techcrunch-91b43cc492d4",
+    "latent-space-a7f60aba24dc",
+    "techmeme-7074214175a2",
+    "techcrunch-0b45e3586a88",
+    "alpha-xiv-a99a9f6b90f4"
   ],
   "errors": [
     "blackrock-bii: BlackRock Investment Institute publications were not found",
